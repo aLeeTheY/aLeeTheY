@@ -1,3 +1,7 @@
+<div align="center">
+    <img src="docs/assets/01__profile_banner__header.png" alt="GitHub profile banner for Vladimir Nikulin — Full-Stack Web & Desktop Developer, M.Sc. Computer Science & AI (VSTU)" width="100%" />
+</div>
+
 # #1
 
 <h1 align="center">Hi 👋, I'm Vladimir</h1>
@@ -148,3 +152,7 @@ Here are some ideas to get you started:
 ![Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 ![Stats](./profile/stats.svg)
+
+<div align="center">
+    <img src="docs/assets/02__profile_banner__footer.png" alt="Dark violet footer strip closing the GitHub profile README: EOF — Built with love by aLeeTheY" width="100%" />
+</div>
