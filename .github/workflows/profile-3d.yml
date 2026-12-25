@@ -1,8 +1,8 @@
 name: GitHub-Profile-3D-Contrib
 
 on:
-    schedule: # 03:00 JST == 18:00 UTC
-        - cron: "0 18 * * *"
+    schedule: # 03:00 MSK == 00:00 UTC
+        - cron: "0 0 * * *"
     workflow_dispatch:
 
 permissions:
@@ -18,10 +18,18 @@ jobs:
               env:
                   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
                   USERNAME: ${{ github.repository_owner }}
-                  # MAX_REPOS: 100                                              # максимальное количество репозиториев для анализа (опционально)
-                  # SETTING_JSON: ./settings.json                               # путь к JSON-файлу настроек (опционально)
-                  # GITHUB_ENDPOINT: https://github.mycompany.com/api/graphql   # конечная точка Github GraphQL (опционально)
-                  # YEAR: 2026                                                  # календари прошлых лет (опционально)
+
+                  # максимальное количество репозиториев для анализа (опционально)
+                  # MAX_REPOS: 100
+
+                  # путь к JSON-файлу настроек (опционально)
+                  SETTING_JSON: ./settings.json
+
+                  # конечная точка Github GraphQL (опционально)
+                  # GITHUB_ENDPOINT: https://github.mycompany.com/api/graphql
+
+                  # календари прошлых лет (опционально)
+                  # YEAR: 2026
             - name: Commit & Push
               run: |
                   git config user.name github-actions

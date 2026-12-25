@@ -1,0 +1,14 @@
+{
+    "type": "season",
+    "fileName": "profile-custom-season-night.svg",
+    "backgroundColor": "#0D0914",
+    "foregroundColor": "#C084FC",
+    "strongColor": "#E879F9",
+    "weakColor": "#4C1D95",
+    "radarColor": "#A855F7",
+    "growingAnimation": true,
+    "contribColors1": ["#1E1B2E", "#3B2A5C", "#5B3E8A", "#7C4DB8", "#A36CE6"],
+    "contribColors2": ["#1E1B2E", "#4C1D95", "#6D28D9", "#8B5CF6", "#C084FC"],
+    "contribColors3": ["#1E1B2E", "#7C2D12", "#B45309", "#D97706", "#F59E0B"],
+    "contribColors4": ["#1E1B2E", "#1E3A5F", "#1E40AF", "#3B82F6", "#60A5FA"]
+}
