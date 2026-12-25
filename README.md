@@ -2,16 +2,29 @@
     <img src="docs/assets/01__profile_banner__header.png" alt="GitHub profile banner for Vladimir Nikulin — Full-Stack Web & Desktop Developer, M.Sc. Computer Science & AI (VSTU)" width="100%" />
 </div>
 
-### `[06 // CODING CHALLENGES]`
+### `[05 // CHALLENGES // LeetCode]`
+
+---
 
 <div align="center">
 
-[![CodeAbbey](https://www.codeabbey.com/index/user_banner/worknikus.png)](https://www.codeabbey.com/index/user_profile/worknikus)
 [![LeetCode Stats](https://leetcard.jacoblin.cool/aLeeTheY?theme=dark&font=Montserrat&ext=heatmap&border=0&radius=0)](https://leetcode.com/u/aLeeTheY/)
 
 </div>
 
+### `[06 // CHALLENGES // CodeAbbey]`
+
+---
+
+<div align="center">
+
+[![CodeAbbey](https://www.codeabbey.com/index/user_banner/worknikus.png)](https://www.codeabbey.com/index/user_profile/worknikus)
+
+</div>
+
 ### `[07 // ACTIVITY]`
+
+---
 
 <p align="center">
   <picture>
