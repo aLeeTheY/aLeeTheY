@@ -60,15 +60,15 @@ aleethey = dict(
 
 ---
 
-> [!TIP]
-> **LeetCode**
->
-> [![LeetCode Stats](https://leetcard.jacoblin.cool/aLeeTheY?theme=dark&font=Montserrat&border=0&radius=0)](https://leetcode.com/u/aLeeTheY/)
-
-> [!TIP]
+> [!NOTE]
 > **CodeAbbey**
 >
 > [![CodeAbbey](https://www.codeabbey.com/index/user_banner/worknikus.png)](https://www.codeabbey.com/index/user_profile/worknikus)
+
+> [!NOTE]
+> **LeetCode**
+>
+> [![LeetCode Stats](https://leetcard.jacoblin.cool/aLeeTheY?theme=dark&font=Montserrat&border=0&radius=0)](https://leetcode.com/u/aLeeTheY/)
 
 <!-- ### `[05 // CHALLENGES // LeetCode]`
 
