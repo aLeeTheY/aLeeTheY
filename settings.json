@@ -6,12 +6,12 @@
         "foregroundColor": "#111827",
         "strongColor": "#1f2937",
         "weakColor": "#9ca3af",
-        "radarColor": "#6366f1",
+        "radarColor": "#7c3aed",
         "growingAnimation": true,
-        "contribColors1": ["#fefce8", "#fef9c3", "#ecfccb", "#d9f99d", "#bef264"],
-        "contribColors2": ["#dcfce7", "#86efac", "#4ade80", "#22c55e", "#15803d"],
-        "contribColors3": ["#fef3c7", "#fcd34d", "#f59e0b", "#f97316", "#c2410c"],
-        "contribColors4": ["#e0e7ff", "#c7d2fe", "#a5b4fc", "#818cf8", "#4f46e5"]
+        "contribColors1": ["#fdf2f8", "#fce7f3", "#fbcfe8", "#f472b6", "#db2777"],
+        "contribColors2": ["#dcfce7", "#86efac", "#22c55e", "#16a34a", "#14532d"],
+        "contribColors3": ["#fef3c7", "#fde047", "#fb923c", "#ea580c", "#dc2626"],
+        "contribColors4": ["#ede9fe", "#ddd6fe", "#a78bfa", "#6d28d9", "#3730a3"]
     },
     {
         "type": "season",
@@ -22,9 +22,9 @@
         "weakColor": "#4c1d95",
         "radarColor": "#a855f7",
         "growingAnimation": true,
-        "contribColors1": ["#2a2a0e", "#4d4a16", "#7a7721", "#a8a438", "#d9f99d"],
-        "contribColors2": ["#052e16", "#14532d", "#166534", "#22c55e", "#4ade80"],
-        "contribColors3": ["#431407", "#92400e", "#d97706", "#fbbf24", "#fb923c"],
-        "contribColors4": ["#1e1b4b", "#3730a3", "#4f46e5", "#818cf8", "#c4b5fd"]
+        "contribColors1": ["#500724", "#831843", "#be185d", "#ec4899", "#f9a8d4"],
+        "contribColors2": ["#14532d", "#166534", "#15803d", "#22c55e", "#4ade80"],
+        "contribColors3": ["#7c2d12", "#c2410c", "#ea580c", "#f97316", "#facc15"],
+        "contribColors4": ["#17153b", "#2e1065", "#4c1d95", "#7c3aed", "#a5b4fc"]
     }
 ]
