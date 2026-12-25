@@ -1,14 +1,30 @@
-{
-    "type": "season",
-    "fileName": "profile-custom-season-night.svg",
-    "backgroundColor": "#0D0914",
-    "foregroundColor": "#C084FC",
-    "strongColor": "#E879F9",
-    "weakColor": "#4C1D95",
-    "radarColor": "#A855F7",
-    "growingAnimation": true,
-    "contribColors1": ["#1E1B2E", "#3B2A5C", "#5B3E8A", "#7C4DB8", "#A36CE6"],
-    "contribColors2": ["#1E1B2E", "#4C1D95", "#6D28D9", "#8B5CF6", "#C084FC"],
-    "contribColors3": ["#1E1B2E", "#7C2D12", "#B45309", "#D97706", "#F59E0B"],
-    "contribColors4": ["#1E1B2E", "#1E3A5F", "#1E40AF", "#3B82F6", "#60A5FA"]
-}
+[
+    {
+        "type": "season",
+        "fileName": "day.svg",
+        "backgroundColor": "#ffffff",
+        "foregroundColor": "#111827",
+        "strongColor": "#1f2937",
+        "weakColor": "#9ca3af",
+        "radarColor": "#7c3aed",
+        "growingAnimation": true,
+        "contribColors1": ["#f3e8ff", "#d8b4fe", "#c084fc", "#a855f7", "#7e22ce"],
+        "contribColors2": ["#ecfccb", "#d9f99d", "#bef264", "#a3e635", "#65a30d"],
+        "contribColors3": ["#fef9c3", "#fde047", "#facc15", "#fb923c", "#ea580c"],
+        "contribColors4": ["#e0e7ff", "#c7d2fe", "#a5b4fc", "#818cf8", "#4f46e5"]
+    },
+    {
+        "type": "season",
+        "fileName": "night.svg",
+        "backgroundColor": "#0d0914",
+        "foregroundColor": "#e5e7eb",
+        "strongColor": "#c084fc",
+        "weakColor": "#4c1d95",
+        "radarColor": "#a855f7",
+        "growingAnimation": true,
+        "contribColors1": ["#2e1065", "#6d28d9", "#a855f7", "#c084fc", "#e879f9"],
+        "contribColors2": ["#1a2e05", "#3f6212", "#65a30d", "#a3e635", "#d9f99d"],
+        "contribColors3": ["#3b1d06", "#854d0e", "#ca8a04", "#facc15", "#fb923c"],
+        "contribColors4": ["#1e1b4b", "#3730a3", "#4f46e5", "#818cf8", "#c4b5fd"]
+    }
+]
