@@ -47,7 +47,30 @@
 
 ---
 
-### `[05 // CHALLENGES // LeetCode]`
+```python
+aleethey = dict(
+    name="Vladimir Nikulin", 
+    role="Full-Stack Web & Desktop Developer",
+    education="M.Sc. CS & AI // VSTU", 
+    focus=["Web", "Desktop", "AI/ML"]
+)
+```
+
+### `[05 // CHALLENGES]`
+
+---
+
+> [!TIP]
+> **LeetCode**
+>
+> [![LeetCode Stats](https://leetcard.jacoblin.cool/aLeeTheY?theme=dark&font=Montserrat&border=0&radius=0)](https://leetcode.com/u/aLeeTheY/)
+
+> [!TIP]
+> **CodeAbbey**
+>
+> [![CodeAbbey](https://www.codeabbey.com/index/user_banner/worknikus.png)](https://www.codeabbey.com/index/user_profile/worknikus)
+
+<!-- ### `[05 // CHALLENGES // LeetCode]`
 
 ---
 
@@ -65,7 +88,7 @@
 
 [![CodeAbbey](https://www.codeabbey.com/index/user_banner/worknikus.png)](https://www.codeabbey.com/index/user_profile/worknikus)
 
-</div>
+</div> -->
 
 ### `[07 // ACTIVITY]`
 
