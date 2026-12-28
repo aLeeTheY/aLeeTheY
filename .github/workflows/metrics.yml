@@ -35,8 +35,9 @@ jobs:
                   config_octicon: yes
 
                   # ! old order with notable:
-                  # config_order: base.activity+community, base.repositories, notable, people, languages, followup, habits
-                  config_order: base.activity+community, base.repositories, people, languages, followup, habits
+                  #   config_order: base.activity+community, base.repositories, notable, people, languages, followup, habits
+                  #   config_order: base.activity, base.repositories, languages, followup, habits
+                  config_order: base.activity, base.repositories, languages, followup
 
                   config_padding: 0, 0
                   config_timezone: Europe/Moscow
@@ -45,13 +46,13 @@ jobs:
                   plugin_followup_archived: yes
                   plugin_followup_sections: repositories
 
-                  plugin_habits: yes
-                  plugin_habits_charts_type: chartist
-                  plugin_habits_days: 14
-                  plugin_habits_facts: yes
-                  plugin_habits_from: 200
-                  plugin_habits_languages_limit: 8
-                  plugin_habits_languages_threshold: 0%
+                  #   plugin_habits: yes
+                  #   plugin_habits_charts_type: chartist
+                  #   plugin_habits_days: 14
+                  #   plugin_habits_facts: yes
+                  #   plugin_habits_from: 200
+                  #   plugin_habits_languages_limit: 8
+                  #   plugin_habits_languages_threshold: 0%
 
                   plugin_languages: yes
                   plugin_languages_analysis_timeout: 15
@@ -75,8 +76,10 @@ jobs:
                   #   plugin_notable_from: organization
                   #   plugin_notable_types: commit, pull_request, issue
 
-                  plugin_people: yes
-                  plugin_people_limit: 24
-                  plugin_people_shuffle: yes
-                  plugin_people_size: 28
-                  plugin_people_types: followers, following
+                  #   plugin_people: yes
+                  #   plugin_people_limit: 24
+                  #   plugin_people_shuffle: yes
+                  #   plugin_people_size: 28
+                  #   plugin_people_types: followers, following
+
+                  plugins_errors_fatal: yes
