@@ -10,6 +10,7 @@ permissions:
 
 jobs:
     build:
+        # ! runs-on: ubuntu-24.04 # enable fixed version if any problems
         runs-on: ubuntu-latest
         name: generate-github-profile-3d-contrib
         steps:
