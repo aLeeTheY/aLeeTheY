@@ -35,8 +35,8 @@ jobs:
                   config_octicon: yes
 
                   # ! old order with notable:
-                  # config_order: base.activity+community, base.repositories, notable, people, languages, followup, habits, base.metadata
-                  config_order: base.activity+community, base.repositories, people, languages, followup, habits, base.metadata
+                  # config_order: base.activity+community, base.repositories, notable, people, languages, followup, habits
+                  config_order: base.activity+community, base.repositories, people, languages, followup, habits
 
                   config_padding: 0, 0
                   config_timezone: Europe/Moscow
