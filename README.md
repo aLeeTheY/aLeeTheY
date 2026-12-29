@@ -32,10 +32,6 @@ Feel free to check out my featured projects in the pinned repositories below.
 
 ---
 
-<!-- <p align="center">
-  <img src="metrics/github-metrics.svg" alt="GitHub activity, repositories, languages, and coding habits metrics for aLeeTheY" width="100%" />
-</p> -->
-
 <div align="left">
   <img src="metrics/github-metrics.svg" alt="GitHub profile metrics for aLeeTheY: activity, community stats, repositories, lines of code, notable contributions, followers, languages, issues/PRs, and coding habits" />
 </div>
@@ -45,25 +41,8 @@ Feel free to check out my featured projects in the pinned repositories below.
 ---
 
 <p>
-  <a href="https://leetcode.com/u/aLeeTheY/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/aLeeTheY?theme=dark&font=Montserrat&border=0&radius=0" />
-      <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/aLeeTheY?theme=light&font=Montserrat&border=0&radius=0" />
-      <img src="https://leetcard.jacoblin.cool/aLeeTheY?theme=dark&font=Montserrat&border=0&radius=0" alt="LeetCode profile and statistics for aLeeTheY" height="120" align="top" />
-    </picture>
-  </a>
-  <a href="https://www.codeabbey.com/index/user_profile/worknikus"><img src="https://www.codeabbey.com/index/user_banner/worknikus.png" alt="CodeAbbey profile and statistics for aLeeTheY" height="60" align="top" /></a>
+  <a href="https://leetcode.com/u/aLeeTheY/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/aLeeTheY?theme=dark&font=Montserrat&border=1&radius=0" /><source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/aLeeTheY?theme=light&font=Montserrat&border=1&radius=0" /><img src="https://leetcard.jacoblin.cool/aLeeTheY?theme=dark&font=Montserrat&border=1&radius=0" alt="LeetCode profile and statistics for aLeeTheY" height="150" align="top" /></picture></a> <a href="https://www.codeabbey.com/index/user_profile/worknikus"><img src="https://www.codeabbey.com/index/user_banner/worknikus.png" alt="CodeAbbey profile and statistics for aLeeTheY" height="60" align="top" /></a>
 </p>
-
-<!-- > [!NOTE]
-> **CodeAbbey**
->
-> [![CodeAbbey](https://www.codeabbey.com/index/user_banner/worknikus.png)](https://www.codeabbey.com/index/user_profile/worknikus)
-
-> [!NOTE]
-> **LeetCode**
->
-> [![LeetCode Stats](https://leetcard.jacoblin.cool/aLeeTheY?theme=dark&font=Montserrat&border=0&radius=0)](https://leetcode.com/u/aLeeTheY/) -->
 
 #### `[02.02 // METRICS // LAST YEAR ACTIVITY]`
 
