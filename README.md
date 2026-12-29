@@ -30,9 +30,11 @@ Feel free to check out my featured projects in the pinned repositories below.
 
 ---
 
-<p align="center">
+<!-- <p align="center">
   <img src="metrics/github-metrics.svg" alt="GitHub Metrics" width="100%" />
-</p>
+</p> -->
+
+<img src="metrics/github-metrics.svg" alt="GitHub Metrics" />
 
 ### `[03 // CHALLENGES]`
 
