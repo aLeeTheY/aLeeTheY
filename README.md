@@ -26,7 +26,26 @@ Open to freelance and other interesting work.
 <br />
 Feel free to check out my featured projects in the pinned repositories below.
 
-### `[02 // METRICS]`
+### `[02 // CHALLENGES]`
+
+---
+
+<p>
+  <a href="https://leetcode.com/u/aLeeTheY/"><img src="https://leetcard.jacoblin.cool/aLeeTheY?theme=dark&font=Montserrat&border=0&radius=0" alt="LeetCode Stats" align="top" /></a>
+  <a href="https://www.codeabbey.com/index/user_profile/worknikus"><img src="https://www.codeabbey.com/index/user_banner/worknikus.png" alt="CodeAbbey Stats" align="top" /></a>
+</p>
+
+<!-- > [!NOTE]
+> **CodeAbbey**
+>
+> [![CodeAbbey](https://www.codeabbey.com/index/user_banner/worknikus.png)](https://www.codeabbey.com/index/user_profile/worknikus)
+
+> [!NOTE]
+> **LeetCode**
+>
+> [![LeetCode Stats](https://leetcard.jacoblin.cool/aLeeTheY?theme=dark&font=Montserrat&border=0&radius=0)](https://leetcode.com/u/aLeeTheY/) -->
+
+### `[03 // METRICS]`
 
 ---
 
@@ -34,9 +53,11 @@ Feel free to check out my featured projects in the pinned repositories below.
   <img src="metrics/github-metrics.svg" alt="GitHub Metrics" width="100%" />
 </p> -->
 
-<img src="metrics/github-metrics.svg" alt="GitHub Metrics" />
+<div align="left">
+  <img src="metrics/github-metrics.svg" alt="GitHub Metrics" />
+</div>
 
-<table width="100%">
+<!-- <table width="100%">
   <tr>
     <td width="50%" valign="top">
       <img src="metrics/github-metrics-left.svg" alt="GitHub Metrics Left" width="100%" />
@@ -45,21 +66,7 @@ Feel free to check out my featured projects in the pinned repositories below.
       <img src="metrics/github-metrics-right.svg" alt="GitHub Metrics Right" width="100%" />
     </td>
   </tr>
-</table>
-
-### `[03 // CHALLENGES]`
-
----
-
-> [!NOTE]
-> **CodeAbbey**
->
-> [![CodeAbbey](https://www.codeabbey.com/index/user_banner/worknikus.png)](https://www.codeabbey.com/index/user_profile/worknikus)
-
-> [!NOTE]
-> **LeetCode**
->
-> [![LeetCode Stats](https://leetcard.jacoblin.cool/aLeeTheY?theme=dark&font=Montserrat&border=0&radius=0)](https://leetcode.com/u/aLeeTheY/)
+</table> -->
 
 ### `[04 // LAST YEAR ACTIVITY]`
 
