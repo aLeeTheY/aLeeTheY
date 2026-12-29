@@ -57,5 +57,9 @@ Feel free to check out my featured projects in the pinned repositories below.
 </p>
 
 <div align="center">
-  <img src="docs/assets/02__profile_banner__footer.png" alt="Footer: EOF — Built with love by aLeeTheY" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/02__profile_banner__footer.png" />
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/light/02__profile_banner__footer.png" />
+    <img src="docs/assets/02__profile_banner__footer.png" alt="Footer: EOF — Built with love by aLeeTheY" width="100%" />
+  </picture>
 </div>
