@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="docs/assets/01__profile_banner__header.png" alt="Profile banner of Vladimir Nikulin — Full-Stack Web and Desktop Developer, M.Sc. in Computer Science and AI at VSTU" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/01__profile_banner__header.png" />
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/light/01__profile_banner__header.png" />
+    <img src="docs/assets/01__profile_banner__header.png" alt="Profile banner of Vladimir Nikulin — Full-Stack Web and Desktop Developer, M.Sc. in Computer Science and AI at VSTU" width="100%" />
+  </picture>
 </div>
 
 <p align="left">
