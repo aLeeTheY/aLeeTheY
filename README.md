@@ -16,7 +16,9 @@
 
 ---
 
-Hi! I'm Vladimir, and I focus on web and desktop development.
+Hello there!
+
+I'm Vladimir, and I focus on web and desktop development.
 <br />
 I love writing code, building projects for myself, and helping clients solve their problems.
 <br />
@@ -26,7 +28,19 @@ Open to freelance and other interesting work.
 <br />
 Feel free to check out my featured projects in the pinned repositories below.
 
-### `[02 // CHALLENGES]`
+### `[02 // METRICS]`
+
+---
+
+<!-- <p align="center">
+  <img src="metrics/github-metrics.svg" alt="GitHub Metrics" width="100%" />
+</p> -->
+
+<div align="left">
+  <img src="metrics/github-metrics.svg" alt="GitHub Metrics" />
+</div>
+
+#### `[02.01 // METRICS // CHALLENGES]`
 
 ---
 
@@ -45,30 +59,7 @@ Feel free to check out my featured projects in the pinned repositories below.
 >
 > [![LeetCode Stats](https://leetcard.jacoblin.cool/aLeeTheY?theme=dark&font=Montserrat&border=0&radius=0)](https://leetcode.com/u/aLeeTheY/) -->
 
-### `[03 // METRICS]`
-
----
-
-<!-- <p align="center">
-  <img src="metrics/github-metrics.svg" alt="GitHub Metrics" width="100%" />
-</p> -->
-
-<div align="left">
-  <img src="metrics/github-metrics.svg" alt="GitHub Metrics" />
-</div>
-
-<!-- <table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <img src="metrics/github-metrics-left.svg" alt="GitHub Metrics Left" width="100%" />
-    </td>
-    <td width="50%" valign="top">
-      <img src="metrics/github-metrics-right.svg" alt="GitHub Metrics Right" width="100%" />
-    </td>
-  </tr>
-</table> -->
-
-### `[04 // LAST YEAR ACTIVITY]`
+#### `[02.02 // METRICS // LAST YEAR ACTIVITY]`
 
 ---
 
