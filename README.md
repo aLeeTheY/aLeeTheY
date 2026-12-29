@@ -1,7 +1,6 @@
 <div align="center">
-    <img src="docs/assets/01__profile_banner__header.png" alt="GitHub profile banner for Vladimir Nikulin — Full-Stack Web & Desktop Developer, M.Sc. Computer Science & AI (VSTU)" width="100%" />
-</div> 
-
+  <img src="docs/assets/01__profile_banner__header.png" alt="GitHub profile banner for Vladimir Nikulin — Full-Stack Web & Desktop Developer, M.Sc. Computer Science & AI (VSTU)" width="100%" />
+</div>
 
 <p align="left">
   <a href="https://linkedin.com/in/aleethey"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-2362bf?logo=linkedin-white&style=for-the-badge" alt="LinkedIn" /></a>
@@ -31,6 +30,10 @@ Feel free to check out my featured projects in the pinned repositories below.
 
 ---
 
+<p align="center">
+  <img src="metrics/github-metrics.svg" alt="GitHub Metrics" width="100%" />
+</p>
+
 ### `[03 // CHALLENGES]`
 
 ---
@@ -58,5 +61,5 @@ Feel free to check out my featured projects in the pinned repositories below.
 </p>
 
 <div align="center">
-    <img src="docs/assets/02__profile_banner__footer.png" alt="Dark violet footer strip closing the GitHub profile README: EOF — Built with love by aLeeTheY" width="100%" />
+  <img src="docs/assets/02__profile_banner__footer.png" alt="Dark violet footer strip closing the GitHub profile README: EOF — Built with love by aLeeTheY" width="100%" />
 </div>
