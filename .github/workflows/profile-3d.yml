@@ -24,7 +24,7 @@ jobs:
                   # MAX_REPOS: 100
 
                   # путь к JSON-файлу настроек (опционально)
-                  SETTING_JSON: ./settings.json
+                  SETTING_JSON: ./profile-3d-contrib/profile-3d-settings.json
 
                   # конечная точка Github GraphQL (опционально)
                   # GITHUB_ENDPOINT: https://github.mycompany.com/api/graphql

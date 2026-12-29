@@ -54,9 +54,9 @@ Feel free to check out my featured projects in the pinned repositories below.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aLeeTheY/aLeeTheY/main/profile-3d-contrib/night.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aLeeTheY/aLeeTheY/main/profile-3d-contrib/day.svg" />
-    <img alt="3D GitHub contribution calendar for aLeeTheY over the past year" src="https://raw.githubusercontent.com/aLeeTheY/aLeeTheY/main/profile-3d-contrib/night.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aLeeTheY/aLeeTheY/main/profile-3d-contrib/my-night.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aLeeTheY/aLeeTheY/main/profile-3d-contrib/my-day.svg" />
+    <img alt="3D GitHub contribution calendar for aLeeTheY over the past year" src="https://raw.githubusercontent.com/aLeeTheY/aLeeTheY/main/profile-3d-contrib/my-night.svg" width="100%" />
   </picture>
 </p>
 

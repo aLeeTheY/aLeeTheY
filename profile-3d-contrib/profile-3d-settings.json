@@ -1,0 +1,30 @@
+[
+    {
+        "type": "season",
+        "fileName": "my-night.svg",
+        "backgroundColor": "#0d1117",
+        "foregroundColor": "#ffffff",
+        "strongColor": "#6C73FF",
+        "weakColor": "#BDC0FF",
+        "radarColor": "#6C73FF",
+        "growingAnimation": true,
+        "contribColors1": ["#FF6EF1", "#FF8BF4", "#FFA8F7", "#FFC5F9", "#FFE2FC"],
+        "contribColors2": ["#00BD55", "#33CA77", "#66D799", "#99E5BB", "#CCF2DD"],
+        "contribColors3": ["#FF824C", "#FF9B70", "#FFB494", "#FFCDB7", "#FFE6DB"],
+        "contribColors4": ["#6C73FF", "#898FFF", "#A7ABFF", "#C4C7FF", "#E2E3FF"]
+    },
+    {
+        "type": "season",
+        "fileName": "my-day.svg",
+        "backgroundColor": "#ffffff",
+        "foregroundColor": "#0B0033",
+        "strongColor": "#6C73FF",
+        "weakColor": "#706695",
+        "radarColor": "#6C73FF",
+        "growingAnimation": true,
+        "contribColors1": ["#FF6EF1", "#CC58C1", "#994291", "#662C60", "#331630"],
+        "contribColors2": ["#00BD55", "#009744", "#007133", "#004C22", "#002611"],
+        "contribColors3": ["#FF824C", "#CC683D", "#994E2E", "#66341E", "#331A0F"],
+        "contribColors4": ["#6C73FF", "#565CCC", "#414599", "#2B2E66", "#161733"]
+    }
+]
