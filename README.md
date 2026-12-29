@@ -36,6 +36,17 @@ Feel free to check out my featured projects in the pinned repositories below.
 
 <img src="metrics/github-metrics.svg" alt="GitHub Metrics" />
 
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <img src="metrics/github-metrics-left.svg" alt="GitHub Metrics Left" width="100%" />
+    </td>
+    <td width="50%" valign="top">
+      <img src="metrics/github-metrics-right.svg" alt="GitHub Metrics Right" width="100%" />
+    </td>
+  </tr>
+</table>
+
 ### `[03 // CHALLENGES]`
 
 ---
