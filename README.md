@@ -31,8 +31,8 @@ Feel free to check out my featured projects in the pinned repositories below.
 ---
 
 <p>
-  <a href="https://leetcode.com/u/aLeeTheY/"><img src="https://leetcard.jacoblin.cool/aLeeTheY?theme=dark&font=Montserrat&border=0&radius=0" alt="LeetCode Stats" align="top" /></a>
-  <a href="https://www.codeabbey.com/index/user_profile/worknikus"><img src="https://www.codeabbey.com/index/user_banner/worknikus.png" alt="CodeAbbey Stats" align="top" /></a>
+  <a href="https://leetcode.com/u/aLeeTheY/"><img src="https://leetcard.jacoblin.cool/aLeeTheY?theme=dark&font=Montserrat&border=0&radius=0" alt="LeetCode Stats" height="120" align="top" /></a>
+  <a href="https://www.codeabbey.com/index/user_profile/worknikus"><img src="https://www.codeabbey.com/index/user_banner/worknikus.png" alt="CodeAbbey Stats" height="60" align="top" /></a>
 </p>
 
 <!-- > [!NOTE]
