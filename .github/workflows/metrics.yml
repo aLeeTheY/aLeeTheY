@@ -34,7 +34,7 @@ jobs:
                   base: header, activity, community, repositories, metadata
                   config_display: regular
                   config_octicon: yes
-                  config_order: base.header, base.activity+community, base.repositories, lines, notable, people, languages, followup, habits
+                  config_order: base.header, introduction, base.activity+community, base.repositories, lines, notable, people, languages, followup, habits
                   config_padding: 0, 12%
                   config_timezone: Europe/Moscow
 
