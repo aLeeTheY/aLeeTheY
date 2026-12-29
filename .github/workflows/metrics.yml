@@ -37,7 +37,7 @@ jobs:
                   # ! old order with notable:
                   #   config_order: base.activity+community, base.repositories, notable, people, languages, followup, habits
                   #   config_order: base.activity, base.repositories, languages, followup, habits
-                  config_order: base.activity, base.repositories, languages, followup
+                  config_order: base.activity+community, base.repositories, people, languages, followup
 
                   config_padding: 0, 0
                   config_timezone: Europe/Moscow
@@ -76,10 +76,10 @@ jobs:
                   #   plugin_notable_from: organization
                   #   plugin_notable_types: commit, pull_request, issue
 
-                  #   plugin_people: yes
-                  #   plugin_people_limit: 24
-                  #   plugin_people_shuffle: yes
-                  #   plugin_people_size: 28
-                  #   plugin_people_types: followers, following
+                  plugin_people: yes
+                  plugin_people_limit: 24
+                  plugin_people_shuffle: yes
+                  plugin_people_size: 28
+                  plugin_people_types: followers, following
 
                   plugins_errors_fatal: yes
