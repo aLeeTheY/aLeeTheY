@@ -1,85 +1,39 @@
-name: Use Visitor Counter Logic
+name: Update Visitor Count
 
 on:
-  pull_request:
-    branches:
-      - main
   schedule:
     - cron: '45 23 * * *' # 02:45 MSK (23:45 UTC)
   workflow_dispatch:
 
 permissions:
   contents: write
-  pull-requests: write
 
 jobs:
   update-visitor-count:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout current repository
+      - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Shallow clone visitor counter logic
-        run: git clone --depth=1 https://github.com/brown9804/github-visitor-counter.git
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
 
-      - name: Install dependencies for github-visitor-counter
-        run: |
-          cd github-visitor-counter
-          npm ci
-
-      - name: Run visitor counter logic (merges traffic into metrics.json)
-        run: node github-visitor-counter/update_repo_views_counter.js
+      - name: Update metrics and totals
+        run: node .github/scripts/update_visitor_counter.js
         env:
           TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
           REPO: ${{ github.repository }}
 
-      - name: Compute total views
-        run: |
-          node -e "
-            const fs = require('fs');
-            const m = JSON.parse(fs.readFileSync('metrics.json', 'utf8'));
-            const totalVisitors = m.reduce((s, d) => s + (d.count || 0), 0);
-            const totalUniqueVisitors = m.reduce((s, d) => s + (d.uniques || 0), 0);
-            fs.writeFileSync('total.json', JSON.stringify({ totalVisitors, totalUniqueVisitors }, null, 2));
-          "
-
-      - name: Clean up visitor counter logic
-        run: rm -rf github-visitor-counter
-
-      - name: Configure Git author
+      - name: Commit and push changes
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-
-      - name: Commit and push changes (PR)
-        if: github.event_name == 'pull_request'
-        env:
-          TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          git fetch origin
-          git checkout -b ${{ github.event.pull_request.head.ref }} origin/${{ github.event.pull_request.head.ref }}
-          git add "*.md" metrics.json total.json
-          git commit -m "Update visitor count" || echo "No changes to commit"
-          git remote set-url origin https://x-access-token:${TOKEN}@github.com/${{ github.repository }}
-          git pull --rebase origin ${{ github.event.pull_request.head.ref }} || echo "No rebase needed"
-          git push origin HEAD:${{ github.event.pull_request.head.ref }}
-
-      - name: Commit and push changes (non-PR)
-        if: github.event_name != 'pull_request'
-        env:
-          TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          git fetch origin
-          git checkout main
-          git add "*.md" metrics.json total.json
+          git add metrics.json total.json
           git commit -m "Update visitor count" || echo "No changes to commit"
           git remote set-url origin https://x-access-token:${TOKEN}@github.com/${{ github.repository }}
           git pull --rebase origin main || echo "No rebase needed"
