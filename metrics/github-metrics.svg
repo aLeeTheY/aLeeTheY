@@ -30,20 +30,20 @@
                         <div class="field calendar">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
-                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="105" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="120" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -246,10 +246,10 @@
                 </h2>
                 <div class="row">
                     <section class="people">
-                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABgcCBQgE/8QAKBAAAgEDAwQBBAMAAAAAAAAAAQIDBBEhAAUxBhJBUWEHEyJxgZHB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwQC/8QAGhEBAAMBAQEAAAAAAAAAAAAAAQACAxESIf/aAAwDAQACEQMRAD8AUclG0MbSMpIUDAF73xYfJJA13bp07vW17WlbOkSll7jGVP4ebE+/edH0HTySISR+RI7cYSxGSP2Bqf1CnqY4aagqKuKRp3cCRUAKgAWW3HJOeeNS6XR+S3DEuKxUUFRHu1E8gUJLFh09X8j4wdVNVTgTNm38aOumtjjWPcpuztDMq91gBYA4HzfVDudKsVWygeNLV6Se1fLyaGgpXkcQhCxK47R78aHuudlnqpY4qeL7skLnv7Tw2MW4vfz559aafSdPGu2QyBbySBmZjybXsP1jU962ynavpZVDxy1JKysjG7WAI58/PNsetY0z6RcNPKxYbL0lV0G3CmmdGq5laZ473+2DjFv6+Tc/oI37aJotzlR6fuYebDWiqqKOBJTEiqcLe2SOMnSc6pJfep2bnjHxj/NIV8kFfT2f/9k=" width="28" height="28" alt="" />
-                        <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAACXBIWXMAAAsTAAALEwEAmpwYAAAB00lEQVR4nM3WXauiQACA4fOr+yOVeqFYUVFkSItG34zpoqZ1odVVhmDUjemV0SAyBzpslnX6OLXsvlciw8M4yowfPM+Dt8bz/AcAQH9rAIB/iuZyuVKpVCwWcRyXZfnnqKZpFEWxLAshRH+Komi73VYqFUVRnkZVVTVN03EcdC3P8wiCeA7t9XoURUVRdFU8Tnk2m4mi+Cja7/dvi19BCDOZTGIdwCWqKEqz2UQP5/v+cDi8g2IY5vv+4yhCyHVdhmFuoZvNBj1foVCQJOkKOhqNGIZJjAYASJJ0Fw2C4Liy4BSlaXq1WiVGS5Iky/LpnVQqJQjCpTsejwVBSKLz+fy7iQwGgyAIEEK73c627a/ry8niOH6Gtlot27a/QyGEqqqKoui67o1FSD4+juNhGKLXcl232+3G6CNv425hGGIYFqOmab6OIoQ4jovRWq32FnSxWMRovV5/C0rTdIxOJpP9fv+i6DhOPp8/+04JgrAs68diEASGYWiadoZqmlYul5fLpWVZj+x7xyCEjUaDJMlb+ynLsul0ejqdTg55nncVWq/Xvw7pun66VYPbZ5QsyxzHtdttURQxDCNJ0jCMarWazWY7nc7vQ//fEa0/hf6N355PK0D3JmdlQGYAAAAASUVORK5CYII=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAABAYHBQL/xAAtEAACAQMCBAQFBQAAAAAAAAABAwIEBREAEgYTITEUQVFhIjKBkbEjQkNSof/EABYBAQEBAAAAAAAAAAAAAAAAAAQDAv/EAB4RAAEFAAMBAQAAAAAAAAAAAAEAAgMEERITISIy/9oADAMBAAIRAxEAPwCl2mhDHMNbcaip5O3KI7IDM+2QBnHQ+flrJvdnrqi5wMKmoWgy/i+A4+muuGDUDiOsqEyWtdQhD3fp5yRCeP8ASNCNMlV1S199nzJrnnmtwAcdMDOO/XR5JCw4E2vCJBpWow8l3hCN4C8xJ6nHv76GaobyPnx03Y76X76mpo7C1yLpUNqCVwi3OTATZDPXJ9DrcaXJYYBs+gHc+w1SM8xqnI3reQk27cZGyLUUSnAQkhVRJcROYXDG8bPLIyfpo+grLTeVc/xqRNh+ESkQJj1HqfxqGX6pcu4LbBshOUdkjn5o+h0ZwRcqq3XyhjSNK1VFQFsV+w588eulW6zXn58xGqWXRfr3VW7rf6KW+0JkTPnoK2Hs0cwZP5+2m+5OU2snKLIkdu+odx9VNpONXSQRExmoRP8AXbAYxp5tRMLZTSBOWwDZde8pdSfudR6uDAtumL3nV//Z" width="28" height="28" alt="" />
+                        <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAACXBIWXMAAAsTAAALEwEAmpwYAAAB00lEQVR4nM3WXauiQACA4fOr+yOVeqFYUVFkSItG34zpoqZ1odVVhmDUjemV0SAyBzpslnX6OLXsvlciw8M4yowfPM+Dt8bz/AcAQH9rAIB/iuZyuVKpVCwWcRyXZfnnqKZpFEWxLAshRH+Komi73VYqFUVRnkZVVTVN03EcdC3P8wiCeA7t9XoURUVRdFU8Tnk2m4mi+Cja7/dvi19BCDOZTGIdwCWqKEqz2UQP5/v+cDi8g2IY5vv+4yhCyHVdhmFuoZvNBj1foVCQJOkKOhqNGIZJjAYASJJ0Fw2C4Liy4BSlaXq1WiVGS5Iky/LpnVQqJQjCpTsejwVBSKLz+fy7iQwGgyAIEEK73c627a/ry8niOH6Gtlot27a/QyGEqqqKoui67o1FSD4+juNhGKLXcl232+3G6CNv425hGGIYFqOmab6OIoQ4jovRWq32FnSxWMRovV5/C0rTdIxOJpP9fv+i6DhOPp8/+04JgrAs68diEASGYWiadoZqmlYul5fLpWVZj+x7xyCEjUaDJMlb+ynLsul0ejqdTg55nncVWq/Xvw7pun66VYPbZ5QsyxzHtdttURQxDCNJ0jCMarWazWY7nc7vQ//fEa0/hf6N355PK0D3JmdlQGYAAAAASUVORK5CYII=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAABAYFBwIDCP/EAC0QAAEDAwIEAgsAAAAAAAAAAAECAwQABREGIRITQVExYQcUIiNCUnGBkaHw/8QAFwEAAwEAAAAAAAAAAAAAAAAAAgMEAf/EABsRAQADAQEBAQAAAAAAAAAAAAEAAhESAwQh/9oADAMBAAIRAxEAPwB5tjAIFbJN5jR40hQdZHJOClSSSrfH9isrU4MCoiQ3zFucsRmOS/mQFpGXgN9+23XtUvtdD8lXzVrddkrClx7vbRKi7DJQpPyEdKjZDI5p2pc0DeEy9Xagjx8+qKbQtKMYAKNth9D+qaJJ98qmUejYFjm6EqzVvpPetsh+32BDa3W/YclObgL68A647n8UPoRmRrW1OtOXOULrGcVziXd3m17gnPY5Hlt5VUbSiteVHNGwpsqApxyFJdjrdZLbhbVjjQrxSfKjvToyL87cuxig6omaU1XPdszzciMFcrhdGUOhIxkH7E5FW3p7WVqv9tEyQ4mG9xFC2VkK4SOx6jeud/hoYqOfGjKAZMbK7P/Z" width="28" height="28" alt="" />
+                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABgcCBQgE/8QAKBAAAgEDAwQBBAMAAAAAAAAAAQIDBBEhAAUxBhJBUWEHEyJxgZHB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAwQC/8QAGhEBAAMBAQEAAAAAAAAAAAAAAQACAxESIf/aAAwDAQACEQMRAD8AUclG0MbSMpIUDAF73xYfJJA13bp07vW17WlbOkSll7jGVP4ebE+/edH0HTySISR+RI7cYSxGSP2Bqf1CnqY4aagqKuKRp3cCRUAKgAWW3HJOeeNS6XR+S3DEuKxUUFRHu1E8gUJLFh09X8j4wdVNVTgTNm38aOumtjjWPcpuztDMq91gBYA4HzfVDudKsVWygeNLV6Se1fLyaGgpXkcQhCxK47R78aHuudlnqpY4qeL7skLnv7Tw2MW4vfz559aafSdPGu2QyBbySBmZjybXsP1jU962ynavpZVDxy1JKysjG7WAI58/PNsetY0z6RcNPKxYbL0lV0G3CmmdGq5laZ473+2DjFv6+Tc/oI37aJotzlR6fuYebDWiqqKOBJTEiqcLe2SOMnSc6pJfep2bnjHxj/NIV8kFfT2f/9k=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAABQIEBgP/xAAoEAACAQQBAgYCAwAAAAAAAAABAgMABAUREiExBhMUQVFxImGBsfD/xAAXAQEBAQEAAAAAAAAAAAAAAAAEAgED/8QAHBEBAAICAwEAAAAAAAAAAAAAAQADAhESISIx/9oADAMBAAIRAxEAPwB3P3hgsreztVhTzAeRaIEgDXbf+6UEmLWVUkeJwFO1YA6+ank7lp8ghATax6XZ6e9IYG6z0mAlmSC39Wm4/StKCjfz9VDWu2Zy0Qma3MY5JLID97FZfLeNMZjMhPZ3E8nnQtxfgnTda69hvreGM5KCG3llXmYopOaR/rfvUM/4HwOYntby8tX9Q9tGrlenIqNbP76Uc8OmdT0Q+8lCzo0n4Rldb9t1CzyM0E8jQMkglABAOx/dX5FV4RyANUzj7Zl5GIcvmk2GWL0ycAnflJdzornbyMB37Vq7wGaUGLiqKoQD6oLHWcNvqRFJdexZidU3GgKDe6G/Yuuvfc//2Q==" width="28" height="28" alt="" />
                     </section>
                 </div>
@@ -437,7 +437,7 @@
                         <path fill-rule="evenodd" d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 01-1.484.211c-.04-.282-.163-.547-.37-.847a8.695 8.695 0 00-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.75.75 0 01-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75zM6 15.25a.75.75 0 01.75-.75h2.5a.75.75 0 010 1.5h-2.5a.75.75 0 01-.75-.75zM5.75 12a.75.75 0 000 1.5h4.5a.75.75 0 000-1.5h-4.5z"/>
                     </svg>
                     Recent coding habits
-                    <small class="h-details">(computed from last 82 commits)</small>
+                    <small class="h-details">(computed from last 83 commits)</small>
                 </h2>
                 <div class="row">
                     <ul class="facts">
@@ -451,8 +451,8 @@
                     <h3>Commit activity per hour of day</h3>
                     <div class="chart-bars">
                         <div class="entry">
-                            <span class="value">12</span>
-                            <div class="bar" style="height: 28.57142857142857px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
+                            <span class="value">13</span>
+                            <div class="bar" style="height: 30.952380952380953px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
                             00
                         </div>
                         <div class="entry">
@@ -526,8 +526,8 @@
                             14
                         </div>
                         <div class="entry">
-                            <span class="value">1</span>
-                            <div class="bar" style="height: 2.380952380952381px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <span class="value">2</span>
+                            <div class="bar" style="height: 4.761904761904762px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                             15
                         </div>
                         <div class="entry">
@@ -536,8 +536,8 @@
                             16
                         </div>
                         <div class="entry">
-                            <span class="value">5</span>
-                            <div class="bar" style="height: 11.904761904761903px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <span class="value">6</span>
+                            <div class="bar" style="height: 14.285714285714285px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                             17
                         </div>
                         <div class="entry">
@@ -566,8 +566,8 @@
                             22
                         </div>
                         <div class="entry">
-                            <span class="value">4</span>
-                            <div class="bar" style="height: 9.523809523809524px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <span class="value">2</span>
+                            <div class="bar" style="height: 4.761904761904762px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                             23
                         </div>
                     </div>
@@ -592,8 +592,8 @@
                                 Tue
                             </div>
                             <div class="entry">
-                                <span class="value">12</span>
-                                <div class="bar" style="height: 24px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                                <span class="value">13</span>
+                                <div class="bar" style="height: 26px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
                                 Wed
                             </div>
                             <div class="entry">
@@ -617,7 +617,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 30 Dec 2026, 01:13:38 (timezone Europe/Moscow) with lowlighter/metrics@3.35.0-beta</span>
+                <span>Last updated 30 Dec 2026, 09:34:17 (timezone Europe/Moscow) with lowlighter/metrics@3.35.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
