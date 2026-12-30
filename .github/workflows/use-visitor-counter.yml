@@ -6,7 +6,7 @@ on:
       - main
   schedule:
     - cron: '45 23 * * *' # 02:45 MSK (23:45 UTC)
-  workflow_dispatch:  # Allows manual triggering
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -41,8 +41,7 @@ jobs:
           TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
           REPO: ${{ github.repository }}
 
-      - name: Move generated metrics.json to root
-        run: mv github-visitor-counter/metrics.json .
+      # УДАЛЕН ШАГ mv github-visitor-counter/metrics.json . — ОН ЗАТИРАЛ РЕАЛЬНЫЕ ДАННЫЕ ДЕФОЛТОМ
 
       - name: Compute total views
         run: |
