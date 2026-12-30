@@ -6,15 +6,18 @@
   </picture>
 </div>
 
-<p align="left">
+<div align="left">
   <a href="https://linkedin.com/in/aleethey"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-2362bf?logo=linkedin-white&style=for-the-badge" alt="LinkedIn profile of Vladimir Nikulin" /></a>
   <a href="https://t.me/aLeeTheY"><img src="https://custom-icon-badges.demolab.com/badge/Telegram-458ce8?logo=telegram-white&style=for-the-badge" alt="Telegram profile of aLeeTheY" /></a>
   <a href="mailto:aleethey@gmail.com"><img src="https://img.shields.io/badge/Email-b73b2b?style=for-the-badge&logo=gmail&logoColor=fff" alt="Send email to aleethey@gmail.com" /></a>
   <a href="https://kwork.ru/user/aleethey"><img src="https://custom-icon-badges.demolab.com/badge/Kwork-333333?logo=kwork-modern&style=for-the-badge" alt="Kwork freelance profile of aLeeTheY" /></a>
 
-  <img align="right" src="https://komarev.com/ghpvc/?username=aLeeTheY&color=6C73FF&style=for-the-badge" alt="GitHub profile views counter for aLeeTheY" />
-
-</p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=aLeeTheY&color=9398FF&style=for-the-badge" />
+    <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=aLeeTheY&color=3F49FF&style=for-the-badge" />
+    <img align="right" alt="GitHub profile views counter for aLeeTheY" src="https://komarev.com/ghpvc/?username=aLeeTheY&color=9398FF&style=for-the-badge" />
+  </picture>
+</div>
 
 ### `[01 // ABOUT]`
 
