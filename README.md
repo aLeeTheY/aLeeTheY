@@ -13,9 +13,9 @@
   <a href="https://kwork.ru/user/aleethey"><img src="https://custom-icon-badges.demolab.com/badge/Kwork-333333?logo=kwork-modern&style=for-the-badge" alt="Kwork freelance profile of aLeeTheY" /></a>
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=aLeeTheY&color=9398FF&style=for-the-badge" />
-    <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=aLeeTheY&color=3F49FF&style=for-the-badge" />
-    <img align="right" alt="GitHub profile views counter for aLeeTheY" src="https://komarev.com/ghpvc/?username=aLeeTheY&color=9398FF&style=for-the-badge" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=aLeeTheY&color=BEC1FF&style=for-the-badge" />
+    <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=aLeeTheY&color=1824FF&style=for-the-badge" />
+    <img align="right" alt="GitHub profile views counter for aLeeTheY" src="https://komarev.com/ghpvc/?username=aLeeTheY&color=BEC1FF&style=for-the-badge" />
   </picture>
 </div>
 
