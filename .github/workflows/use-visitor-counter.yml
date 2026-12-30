@@ -35,21 +35,20 @@ jobs:
           cd github-visitor-counter
           npm ci
 
-      - name: Run visitor counter logic (updates markdown badges and metrics.json)
+      - name: Run visitor counter logic (merges traffic into metrics.json)
         run: node github-visitor-counter/update_repo_views_counter.js
         env:
           TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
           REPO: ${{ github.repository }}
-
-      # УДАЛЕН ШАГ mv github-visitor-counter/metrics.json . — ОН ЗАТИРАЛ РЕАЛЬНЫЕ ДАННЫЕ ДЕФОЛТОМ
 
       - name: Compute total views
         run: |
           node -e "
             const fs = require('fs');
             const m = JSON.parse(fs.readFileSync('metrics.json', 'utf8'));
-            const total = m.reduce((s, d) => s + (d.count || 0), 0);
-            fs.writeFileSync('total.json', JSON.stringify({ total }));
+            const totalVisitors = m.reduce((s, d) => s + (d.count || 0), 0);
+            const totalUniqueVisitors = m.reduce((s, d) => s + (d.uniques || 0), 0);
+            fs.writeFileSync('total.json', JSON.stringify({ totalVisitors, totalUniqueVisitors }, null, 2));
           "
 
       - name: Clean up visitor counter logic
