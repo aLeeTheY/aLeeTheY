@@ -8,8 +8,8 @@ if (!GITHUB_TOKEN || !REPO) {
   process.exit(1);
 }
 
-const METRICS_FILE = 'metrics.json';
-const TOTAL_FILE = 'total.json';
+const METRICS_FILE = 'visits_history.json';
+const TOTAL_FILE = 'visits_total.json';
 
 async function getLast14DaysTraffic() {
   const res = await fetch(`https://api.github.com/repos/${REPO}/traffic/views`, {
@@ -40,7 +40,7 @@ function readMetrics() {
       const arr = JSON.parse(raw);
       if (Array.isArray(arr)) return arr;
     } catch (e) {
-      console.error('metrics.json is not valid JSON. Starting fresh.');
+      console.error(`${METRICS_FILE} is not valid JSON. Starting fresh.`);
     }
   }
   return [];
@@ -60,7 +60,7 @@ function mergeMetrics(existing, fetched) {
     const merged = mergeMetrics(existing, fetched);
 
     fs.writeFileSync(METRICS_FILE, JSON.stringify(merged, null, 2));
-    console.log(`metrics.json updated with ${merged.length} days`);
+    console.log(`${METRICS_FILE} updated with ${merged.length} days`);
 
     const totalVisitors = merged.reduce((s, d) => s + (d.count || 0), 0);
     const totalUniqueVisitors = merged.reduce((s, d) => s + (d.uniques || 0), 0);
@@ -69,7 +69,7 @@ function mergeMetrics(existing, fetched) {
       TOTAL_FILE,
       JSON.stringify({ totalVisitors, totalUniqueVisitors }, null, 2)
     );
-    console.log(`total.json updated: ${totalVisitors} views, ${totalUniqueVisitors} uniques`);
+    console.log(`${TOTAL_FILE} updated: ${totalVisitors} views, ${totalUniqueVisitors} uniques`);
   } catch (err) {
     console.error(err);
     process.exit(1);
