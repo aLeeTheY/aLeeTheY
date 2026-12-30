@@ -44,6 +44,15 @@ jobs:
       - name: Move generated metrics.json to root
         run: mv github-visitor-counter/metrics.json .
 
+      - name: Compute total views
+        run: |
+          node -e "
+            const fs = require('fs');
+            const m = JSON.parse(fs.readFileSync('metrics.json', 'utf8'));
+            const total = m.reduce((s, d) => s + (d.count || 0), 0);
+            fs.writeFileSync('total.json', JSON.stringify({ total }));
+          "
+
       - name: Clean up visitor counter logic
         run: rm -rf github-visitor-counter
 
@@ -59,7 +68,7 @@ jobs:
         run: |
           git fetch origin
           git checkout -b ${{ github.event.pull_request.head.ref }} origin/${{ github.event.pull_request.head.ref }}
-          git add "*.md" metrics.json
+          git add "*.md" metrics.json total.json
           git commit -m "Update visitor count" || echo "No changes to commit"
           git remote set-url origin https://x-access-token:${TOKEN}@github.com/${{ github.repository }}
           git pull --rebase origin ${{ github.event.pull_request.head.ref }} || echo "No rebase needed"
@@ -72,7 +81,7 @@ jobs:
         run: |
           git fetch origin
           git checkout main
-          git add "*.md" metrics.json
+          git add "*.md" metrics.json total.json
           git commit -m "Update visitor count" || echo "No changes to commit"
           git remote set-url origin https://x-access-token:${TOKEN}@github.com/${{ github.repository }}
           git pull --rebase origin main || echo "No rebase needed"
